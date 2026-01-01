@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>FreshMart Supermarket</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="logo-area">
+            <span class="logo-icon">🛒</span>
+            <div>
+                <h1 class="logo-text">FreshMart</h1>
+                <p class="tagline">Fresh groceries, beauty & more!</p>
+            </div>
+        </div>
+        <div class="user-area">
+            <div class="welcome">
+                Hello, <span id="user-name"></span> 👋
+            </div>
+            <button id="logout-btn" class="secondary-btn">Logout</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Great Deals Every Day</h2>
+            <p>Shop fruits, vegetables, groceries, snacks, and beauty products in one place.</p>
+        </div>
+        <div class="hero-offer">
+            <p>✨ Flat 10% OFF on Beauty & Personal Care ✨</p>
+        </div>
+    </section>
+
+    <main class="main-layout">
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <h3>Categories</h3>
+            <ul id="category-list" class="category-list">
+                <li data-category="all" class="active">All</li>
+                <li data-category="Fruits & Vegetables">Fruits & Vegetables</li>
+                <li data-category="Dairy & Bakery">Dairy & Bakery</li>
+                <li data-category="Snacks & Beverages">Snacks & Beverages</li>
+                <li data-category="Groceries & Staples">Groceries & Staples</li>
+                <li data-category="Beauty & Personal Care">Beauty & Personal Care</li>
+                <li data-category="Home & Cleaning">Home & Cleaning</li>
+            </ul>
+
+            <h3>Search</h3>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search by name or brand" />
+                <button id="search-btn" class="primary-btn small">Search</button>
+                <button id="clear-search-btn" class="secondary-btn small">Clear</button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <section class="content">
+            <section class="products-section">
+                <div class="products-header">
+                    <h2>Products</h2>
+                </div>
+                <div id="products-container" class="products-grid">
+                    <!-- Products will be loaded here by JS -->
+                </div>
+            </section>
+
+            <section class="cart-and-tracking">
+                <section class="cart-section">
+                    <h2>Your Cart</h2>
+                    <div class="cart-summary-box">
+                        <p>Items: <span id="cart-count">0</span></p>
+                        <p>Total: ₹<span id="cart-total">0</span></p>
+                    </div>
+
+                    <ul id="cart-items"></ul>
+
+                    <h3>Delivery Details</h3>
+                    <div class="checkout-form">
+                        <label>Name</label>
+                        <input type="text" id="cust-name" placeholder="Your Name" />
+
+                        <label>Delivery Address</label>
+                        <textarea id="cust-address" rows="3" placeholder="House no, Street, Area, City, Pincode"></textarea>
+
+                        <button type="button" id="add-address-btn" class="secondary-btn small">
+                            Save this address
+                        </button>
+
+                        <label>Saved Addresses</label>
+                        <select id="address-select">
+                            <option value="">-- Select saved address --</option>
+                        </select>
+
+                        <label>Payment Method</label>
+                        <select id="payment-method">
+                            <option value="">Select Payment Method</option>
+                            <option value="UPI">UPI</option>
+                            <option value="Card">Debit/Credit Card</option>
+                            <option value="Cash on Delivery">Cash on Delivery</option>
+                        </select>
+
+                        <button id="checkout-btn" class="primary-btn">Place Order</button>
+                        <p id="message"></p>
+                    </div>
+                </section>
+
+                <section class="tracking-section">
+                    <h2>Track Your Orders</h2>
+                    <button id="load-orders-btn" class="secondary-btn">Show My Orders</button>
+                    <div id="orders-list"></div>
+                </section>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 FreshMart Supermarket • Fast delivery • Best deals • Happy shopping 😊</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

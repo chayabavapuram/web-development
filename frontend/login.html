@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Supermarket - Login</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card">
+            <h1 class="logo-text">FreshMart</h1>
+            <p class="tagline">Your everyday supermarket at your fingertips</p>
+
+            <div class="auth-tabs">
+                <button id="login-tab" class="auth-tab active">Login</button>
+                <button id="signup-tab" class="auth-tab">Sign Up</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form">
+                <h2>Welcome Back 👋</h2>
+                <label>Email</label>
+                <input type="email" id="login-email" required placeholder="demo@example.com" />
+                <label>Password</label>
+                <input type="password" id="login-password" required placeholder="••••••" />
+                <button type="submit" class="primary-btn">Login</button>
+                <p class="hint">Try demo user: demo@example.com / 123456</p>
+            </form>
+
+            <!-- Sign Up Form -->
+            <form id="signup-form" class="auth-form hidden">
+                <h2>Create Account 🛍️</h2>
+                <label>Name</label>
+                <input type="text" id="signup-name" required placeholder="Your Name" />
+                <label>Email</label>
+                <input type="email" id="signup-email" required placeholder="you@example.com" />
+                <label>Password</label>
+                <input type="password" id="signup-password" required placeholder="Choose a password" />
+                <button type="submit" class="primary-btn">Sign Up</button>
+            </form>
+
+            <p id="auth-message" class="auth-message"></p>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
